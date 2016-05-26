@@ -7,3 +7,20 @@
 |3||t1689kun@nos.co.jp||
 |4||y-itou@sun-m.co.jp||
 |5||dip.switch.et.al@gmail.com||
+
+# プロダクトバックログ
+![](https://github.com/devdebu/devdebu/blob/master/wiki/images/product-backlog.JPG)
+
+# ペーパープロト
+![](https://github.com/devdebu/devdebu/blob/master/wiki/images/paperproto1.JPG)
+![](https://github.com/devdebu/devdebu/blob/master/wiki/images/paperproto2.JPG)
+![](https://github.com/devdebu/devdebu/blob/master/wiki/images/paperproto3.JPG)
+![](https://github.com/devdebu/devdebu/blob/master/wiki/images/paperproto4.JPG)
+
+# API
+![](https://github.com/devdebu/devdebu/blob/master/wiki/images/api-1.JPG)
+![](https://github.com/devdebu/devdebu/blob/master/wiki/images/api-2.JPG)
+
+# アーキテクチャ
+
+![](https://github.com/devdebu/devdebu/blob/master/wiki/images/architecture.JPG)
