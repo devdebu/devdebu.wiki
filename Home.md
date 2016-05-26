@@ -6,7 +6,7 @@
 |2||tamanegids2@gmail.com||
 |3||t1689kun@nos.co.jp||
 |4||y-itou@sun-m.co.jp||
-|5||dip.switch.et.al@gmail.com||
+|5|松原和也|dip.switch.et.al@gmail.com|Torokun|
 
 # プロダクトバックログ
 ![](https://github.com/devdebu/devdebu/blob/master/wiki/images/product-backlog.JPG)
