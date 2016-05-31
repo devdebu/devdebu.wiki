@@ -24,3 +24,7 @@
 # アーキテクチャ
 
 ![](https://github.com/devdebu/devdebu/blob/master/wiki/images/architecture.JPG)
+
+# 全体に関わる詳細仕様
+
+ページ遷移でデータ受け渡しが必要な場合はWebStrage（LocalStrage）でブラウザの機能で行う
