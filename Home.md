@@ -10,6 +10,8 @@
 
 # プロダクトバックログ
 ![](https://github.com/devdebu/devdebu/blob/master/wiki/images/product-backlog.JPG)
+スプリント1完了時
+![](https://github.com/devdebu/devdebu/blob/master/wiki/images/product_backlog_after_sprint1.jpg)
 
 # ペーパープロト
 ![](https://github.com/devdebu/devdebu/blob/master/wiki/images/paperproto1.JPG)
